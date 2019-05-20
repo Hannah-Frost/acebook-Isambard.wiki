@@ -26,6 +26,8 @@ Given that the learning goal for this two-week challenge is to learn how to use 
 Github's inbuilt Cards option provides a convenient way of tracking/assigning project tasks. This was preferred by the team over trello as a neat way of keeping everything project-related in a single repository. 
 Rails was a new technology for the whole team and it was therefore agreed that mobbing a practice project setup would be beneficial. This would ensure that everyone is up to speed and in agreement on project file structure, thereby aiding maintainability of the project.  
 
+---
+
 #### Week 1, Monday, Afternoon
 Once the team felt happy with the basics of setting up a rails project, the following goals were agreed and delegated to 3 pairs:
 * Investigate project management options that are available on github
@@ -34,6 +36,8 @@ Once the team felt happy with the basics of setting up a rails project, the foll
 
 #### Reflections
 The aim of the afternoon tasks was to get the project setup steps completed as far as possible, such that the team can make a start on writing the first tests and lines of functional code on Tuesday morning.
+
+---
 
 ### Retrospectives 
 
