@@ -2,7 +2,7 @@
 
 Below is a record of our processes and learning throughout the 2 week Facebook clone challenge
 
-### Stand-ups 
+## Standups 
 #### Week 1, Monday, Morning
 The 2 week project was kick-started with a morning stand-up in which the following goals were decided:
 * Timetable:
@@ -34,13 +34,13 @@ Once the team felt happy with the basics of setting up a rails project, the foll
 * Write up meeting notes and reflect on team choices (hence this wiki page)
 * Convert project specifications into user stories.
 
-#### Reflections
+## Reflections
 The aim of the afternoon tasks was to get the project setup steps completed as far as possible, such that the team can make a start on writing the first tests and lines of functional code on Tuesday morning.
 
 ---
 
-### Retrospectives 
+## Retrospectives 
 
 
-### Knowledge-share sessions
+## Knowledge-share sessions
 
