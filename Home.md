@@ -1,6 +1,6 @@
 # Acebook Challenge
 
-#### Below is a record of our processes and learning throughout the 2 week Facebook clone challenge
+Below is a record of our processes and learning throughout the 2 week Facebook clone challenge
 
 ### Stand-ups 
 #### Week 1, Monday, Morning
