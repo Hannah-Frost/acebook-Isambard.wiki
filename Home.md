@@ -1,10 +1,11 @@
 # Acebook Challenge
 
-## Below is a record of our processes and learning throughout the 2 week Facebook clone challenge
+#### Below is a record of our processes and learning throughout the 2 week Facebook clone challenge
 
 ## Minutes for meetings
 
 ### Stand-ups 
+#### Week 1, Monday, Morning
 The 2 week project was kick-started with a morning stand-up in which the following goals was decided:
 * Timetable 
 
