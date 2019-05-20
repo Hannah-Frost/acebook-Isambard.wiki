@@ -9,11 +9,11 @@ The 2 week project was kick-started with a morning stand-up in which the followi
 * Timetable 
 
 | Time          | Designation   | 
-| ------------- | -------------:| 
-| 9:30          | standup       | 
-| 12:00 - 13:30 | lunch break   |   
-| 13:30         | standup       |    
-| 16:45         | retrospective | 
+| :-----------: | :------------:| 
+| 9:30          | Standup       | 
+| 12:00 - 13:30 | Lunch break   |   
+| 13:30         | Standup       |    
+| 16:45         | Retrospective | 
 
 * Setup a ticketing system on github
 * Turn project specifications into actionable user stories and add these to the ticketing system
