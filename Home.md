@@ -46,6 +46,8 @@ On 2 the morning of day 2 of our group project, agreed to spend the morning mobb
 #### Reflections
 Using continuous integration was prioritised before adding any functional code or tests, to ensure good development workflow (by keeping the master branch clean). The reason we chose to mob was that most of the team had not yet had the opportunity to integrate continuous integration into any past projects and this seemed to be a good opportunity for collaborative growth.
 
+---
+
 #### Week 1, Tuesday, Afternoon
 With the deadline of presenting our MVP to the client (played by one of the coaches) only two days away, we thought it sensible to:
 * Decide on which user stories constitute MVP
@@ -58,6 +60,8 @@ For MVP, the team agreed that we would build a single page app that has 3 routes
 
 #### Retrospective 
 We initially misused our afternoon standup session - we started mobbing a mock of the views and a model of our MVC instead of assigning and prioritising tasks. Time was wasted researching different api’s as a group, when our time would have been spent more effectively by breaking off into pairs to enact measurable project development.
+
+---
 
 ## Knowledge-share sessions
 
