@@ -49,7 +49,7 @@ Using continuous integration was prioritised before adding any functional code o
 #### Week 1, Tuesday, Afternoon
 With the deadline of presenting our MVP to the client (played by one of the coaches) only two days away, we thought it sensible to:
 * Decide on which user stories constitute MVP
-* Estimate how long it will take to complete each user story - using the following [guide] (https://www.atlassian.com/agile/project-management/estimation)
+* Estimate how long it will take to complete each user story - using the following [guide](https://www.atlassian.com/agile/project-management/estimation)
 * Model out the MVC
 * Mock the views
 
