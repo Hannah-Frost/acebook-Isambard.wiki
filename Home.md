@@ -2,8 +2,10 @@
 
 Below is a record of our processes and learning throughout the 2 week Facebook clone challenge
 
-## Standups 
-#### Week 1, Monday, Morning
+[Week 1, Monday](#week1Monday) -- [Week 1, Tuesday](#week1Tuesday) -- 
+
+## Standups
+#### <a name="week1Monday">Week 1, Monday, Morning</a> 
 The 2 week project was kick-started with a morning stand-up in which the following goals were decided:
 * Timetable:
 
@@ -39,7 +41,7 @@ The aim of the afternoon tasks was to get the project setup steps completed as f
 
 ---
 
-#### Week 1, Tuesday, Morning
+#### <a name="week1Tuesday">Week 1, Tuesday, Morning</a> 
 On 2 the morning of day 2 of our group project, agreed to spend the morning mobbing:
 * Mobbing the CI of CICD 
 
