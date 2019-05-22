@@ -2,7 +2,7 @@
 
 Below is a record of our processes and learning throughout the 2 week Facebook clone challenge
 
-[Week 1, Monday](#week1Monday) -- [Week 1, Tuesday](#week1Tuesday) -- 
+[Week 1, Monday](#week1Monday) -- [Week 1, Tuesday](#week1Tuesday) -- [Week 1, Wednesday](#week1Wednesday) -- 
 
 ## Standups
 #### <a name="week1Monday">Week 1, Monday, Morning</a> 
@@ -62,6 +62,53 @@ For MVP, the team agreed that we would build a single page app that has 3 routes
 
 #### Retrospective 
 We initially misused our afternoon standup session - we started mobbing a mock of the views and a model of our MVC instead of assigning and prioritising tasks. Time was wasted researching different api’s as a group, when our time would have been spent more effectively by breaking off into pairs to enact measurable project development.
+
+---
+#### <a name="week1Wednesday">Week 1, Wednesday, Morning</a>
+This mornings stand up involved:
+1. A recap of what was achieved the previous day to make sure that we were all on the same page
+2. Reviewing the items in the to-do column of our project board and picking the days priorities
+3. Deciding who will work on each ticket
+
+We decided to split off into two teams with the aim of:
+* Finish working on getting the site deployed
+* Adding MVP functionality of the sign up and (if there is time) the log in page
+
+#### Reflections
+We all agreed that it was important to make sure that the CI/CD integration was set up and felt optimistic that we would be able to get this done by the end of the day. It was also useful to have a check in an and make sure that we were all happy with the MVP that we were planning on working towards.
+
+---
+
+#### Week 1, Wednesday, Afternoon
+We started off our afternoon catch up by reviewing what had been achieved in the morning:
+- We had set up the sign up and login pages and routes with the assumption that the user would only perform successful actions.
+- Spent time understanding how [routing](https://guides.rubyonrails.org/routing.html) works in Rails and the 'syntactic sugar' that comes with the framework e.g adding resources to your app routes.rb file generates RESTful routes that come with pre and controller actions.
+- We had our app deployed on Heroku which meant that we were on schedule to be able to send our 'client' a link to a live website.
+
+A point that came up during the morning session was that we need to be mindful that we are crediting each others contributions, especially if working off one laptop as we want to make sure that we accurately reflect the distribution of work. We are using the 'Co-authored-by:' feature on Github during pairing sessions.
+
+Overall, the morning went well with progress towards an MVP being made by both groups.
+
+This afternoon was a shorter session than usual as we all had a careers workshop so we tried to keep our goals achievable. We decided to work on:
+* Adding styling to the sign up and login pages
+* Fixing a bug with the Heroku-Travis integration which involved Travis builds showing that they had failed to deploy despite being deployed in Heroku.
+
+#### Reflections
+We started modelling the UI before we had finished our stand up but managed to catch ourselves quickly and bring the focus back to planning the rest of the day. 
+After the stand up we continued to model the UI as a team to make sure everyone was happy with how the app was going to be styled. We also thought that it would be best to continue with the CI/CD configuration to make sure that builds were passing as there was good progress with getting the app deployed in the morning.
+
+#### Retrospective 
+Overall, the team had a productive day and ended the day having completed what we set out to achieve. Everyone felt good about getting some user stories checked off. 
+
+What went well
+- The bug with the CI/CD integration was fixed which was great - this turned out to be due to redundant code in our Travis configuration file. 
+- We added had some initial styling to our app but ended up wasting some time as we tried to implement a css template but realised that the CSS was tightly coupled with the structure of the HTML which made it quite difficult to use and we didn't feel like it would be code that we would be happy to include in our project.
+
+Key learnings:
+- We became aware of the pitfalls of following tutorials and the importance of thinking about what you are trying to achieve and what your code is actually doing. 
+- Make use of the resources that we have - coaches and other cohort members can help remove blockers. 
+- Focus on meeting the minimum requirements.
+- Using templates for CSS can tie you to a specific way of structuring your HTML.
 
 ---
 
