@@ -98,7 +98,7 @@ We started modelling the UI before we had finished our stand up but managed to c
 After the stand up we continued to model the UI as a team to make sure everyone was happy with how the app was going to be styled. We also thought that it would be best to continue with the CI/CD configuration to make sure that builds were passing as there was good progress with getting the app deployed in the morning.
 
 #### Retrospective 
-Overall, the team had a productive day and ended the day having completed what we set out to achieve. Everyone felt good about getting some user stories checked off. We ended up losing some time as we tried to implement a css template but realised that the CSS was tightly coupled with the structure of the HTML which made it quite difficult to use and we didn't feel like it would be code that we would be happy to include in our project.
+Overall, the team had a productive day and ended the day having completed what we set out to achieve. Everyone felt positive about getting some user stories checked off. We ended up losing some time as we tried to implement a css template but realised that the CSS was tightly coupled with the structure of the HTML which made it quite difficult to use and we didn't feel like it would be code that we would be happy to include in our project.
 
 What went well
 - Fixed the bug with the CI/CD integration which was great - this turned out to be due to redundant code in our Travis configuration file. 
