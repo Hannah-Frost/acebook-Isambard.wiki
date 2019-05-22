@@ -90,7 +90,7 @@ A point that came up during the morning session was that we need to be mindful t
 Overall, the morning went well with progress towards an MVP being made by both groups.
 
 This afternoon was a shorter session than usual as we all had a careers workshop so we tried to keep our goals achievable. We decided to work on:
-* Adding styling to the sign up and login pages
+* Adding styling to the sign up and login pages.
 * Fixing a bug with the Heroku-Travis integration which involved Travis builds showing that they had failed to deploy despite being deployed in Heroku.
 
 #### Reflections
@@ -98,17 +98,18 @@ We started modelling the UI before we had finished our stand up but managed to c
 After the stand up we continued to model the UI as a team to make sure everyone was happy with how the app was going to be styled. We also thought that it would be best to continue with the CI/CD configuration to make sure that builds were passing as there was good progress with getting the app deployed in the morning.
 
 #### Retrospective 
-Overall, the team had a productive day and ended the day having completed what we set out to achieve. Everyone felt good about getting some user stories checked off. 
+Overall, the team had a productive day and ended the day having completed what we set out to achieve. Everyone felt good about getting some user stories checked off. We ended up losing some time as we tried to implement a css template but realised that the CSS was tightly coupled with the structure of the HTML which made it quite difficult to use and we didn't feel like it would be code that we would be happy to include in our project.
 
 What went well
-- The bug with the CI/CD integration was fixed which was great - this turned out to be due to redundant code in our Travis configuration file. 
-- We added had some initial styling to our app but ended up wasting some time as we tried to implement a css template but realised that the CSS was tightly coupled with the structure of the HTML which made it quite difficult to use and we didn't feel like it would be code that we would be happy to include in our project.
+- Fixed the bug with the CI/CD integration which was great - this turned out to be due to redundant code in our Travis configuration file. 
+- Added styling to our app that can be easily applied to other areas of the app.
+- Made good progress towards an MVP which means we might have time to implement the database functionality to support user authentication before the client meeting.
 
 Key learnings:
 - We became aware of the pitfalls of following tutorials and the importance of thinking about what you are trying to achieve and what your code is actually doing. 
 - Make use of the resources that we have - coaches and other cohort members can help remove blockers. 
 - Focus on meeting the minimum requirements.
-- Using templates for CSS can tie you to a specific way of structuring your HTML.
+- Using CSS templates can tie you to a specific way of structuring your HTML and might not always be quicker if you only need to add a minimal amount of styling.
 
 ---
 
