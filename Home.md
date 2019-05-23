@@ -1,13 +1,13 @@
 # Acebook Challenge
 
-Below is a record of our processes and learning throughout the 2 week Facebook clone challenge
+Below is a record of our processes and learning throughout the 2 week Facebook clone challenge.
 
-[Week 1, Monday](#week1Monday) -- [Week 1, Tuesday](#week1Tuesday) -- [Week 1, Wednesday](#week1Wednesday) -- [Week 1, Thursday](#week1Thursday)
 
 ## Standups
 #### <a name="week1Monday">Week 1, Monday, Morning</a> 
 The 2 week project was kick-started with a morning stand-up in which the following goals were decided:
-* Timetable:
+
+Timetable:
 
 | Time          | Designation   | 
 | :-----------: | :------------:| 
