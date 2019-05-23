@@ -2,7 +2,6 @@
 
 Below is a record of our processes and learning throughout the 2 week Facebook clone challenge
 
-[Week 1, Monday](#week1Monday) -- [Week 1, Tuesday](#week1Tuesday) -- [Week 1, Wednesday](#week1Wednesday) -- 
 
 ## Standups
 #### <a name="week1Monday">Week 1, Monday, Morning</a> 
