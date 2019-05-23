@@ -2,6 +2,7 @@
 
 Below is a record of our processes and learning throughout the 2 week Facebook clone challenge
 
+[Week 1, Monday](#week1Monday) -- [Week 1, Tuesday](#week1Tuesday) -- [Week 1, Wednesday](#week1Wednesday) -- [Week 1, Thursday](#week1Thursday)
 
 ## Standups
 #### <a name="week1Monday">Week 1, Monday, Morning</a> 
@@ -111,6 +112,23 @@ Key learnings:
 - Using CSS templates can tie you to a specific way of structuring your HTML and might not always be quicker if you only need to add a minimal amount of styling.
 
 ---
+
+#### <a name="week1Thursday">Week 1, Thursday, Morning</a> 
+Confirmed we would work on the tickets chosen during yesterday’s retro:
+* Finish styling
+* Implement databases
+* Carry on with setup: linter, coverage and associated badges to README
+
+Joined by one of the coaches who as a client would like to see her username displayed on landing and posts pages.
+
+
+#### Reflections
+Together with the coach we discussed our development approach and our MVP decisions.
+We discussed the difference between MVP and prototype and how we are using a behaviour driven development letting the UX drive our development priorities.
+
+
+---
+
 
 ## Knowledge-share sessions
 
