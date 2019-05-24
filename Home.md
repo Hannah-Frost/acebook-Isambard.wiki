@@ -160,8 +160,41 @@ In our morning stand-up we concluded that linking the Users database to its corr
 
 However we also believe it is greatly in our interest to not just implement, but to understand the database environment. 
 
-#### Retrospective
+#### Reflections
 Ultimately, by the end of the morning we aim to have a more developed understanding of a database’s interaction with rails, travis, and heroku as well as successfully link the Users database to the ‘sign in’ html form. Styling fixes, although ranked a lower priority, are also being worked on (shout out to Marcus).
+
+---
+
+#### Week 1, Friday, Afternoon
+
+#### Reflections
+
+#### Understanding how rails handles different environments and databases:
+ 
+Development environment is on your computer, and is visible when you run `rails server`.
+Running `rails db` in the command line accesses the development database.
+
+Production database is separate (can be connected to by cloning the appropriate heroku repository). It is handled entirely by heroku.
+
+Test environment is only interacted with when using RSpec or directly looking into the test database via PSQL. RSpec-helper updates migrations every time RSpec is run, which in turn updates the test environment.
+Overall, the test and production environments are not typically manually altered.
+
+#### Experimenting with Devise:
+
+
+Devise is a rack-based engine that allows for easier authentication of users.
+
+Resources used to set-up and research Devise: [Set-up Guide](http://devise.plataformatec.com.br/#controller-filters-and-helpers)
+
+Implementing devise has taken longer than expected, due to a few issues experienced:
+* Unable to add devise to existing tables.
+* Could recognise existing tables however running migrations threw ‘duplicate name' error.
+* Had to remove previously created table and recreate it using devise methods (`rails generate devise User`).
+
+A main takeaway from this has been to research potential add-ons in advance as it can avoid time-consuming issues later on (such as having to recreate tables and deleting previously generated files).
+
+
+#### Retrospective
 
 ---
 
