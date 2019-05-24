@@ -129,6 +129,28 @@ We discussed the difference between MVP and prototype and how we are using a beh
 
 ---
 
+#### Week 1, Thursday, Afternoon
+We would work 30 minutes more in styling and setting up.
+After this we will all work together on the databases.
+
+#### Reflections
+The group working on styling realised about the importance of naming html elements appropriately as the project grows. Naming these element and divide them between classes and id’s makes the styling easier.
+
+The group working on set up needed to constantly ask Hannah to accept third parties apps to connect to her github as she is the creator of the repository. 
+ 
+
+#### Retrospective 
+We all agreed we had a productive day.
+We realised that set up takes a lot of work but doesn't feel like we did much once we completed the tasks we set to ourselves. We manage to finish everything we wanted to do from the setup point of view. More research need to be done in order to add a code coverage badge in our readme.
+
+The team working on styling enjoyed working on Max code. They found it interesting to work on someone else code and enjoyed the refactoring process. 
+When mobbing is easy to get distracted and need to put more effort on slowing down and being sure that everyone understand the current step before moving forward. 
+As Rails does a really good job setting up a file structure and organizing the code for us we are struggling some times to understand what is going on under the hood.
+We would like to understand how the three databases we currently have (Test, Development and Production) are set up.
+
+---
+
+
 
 ## Knowledge-share sessions
 
