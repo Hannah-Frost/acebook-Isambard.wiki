@@ -150,6 +150,20 @@ We would like to understand how the three databases we currently have (Test, Dev
 
 ---
 
+#### Week 1, Friday, Morning
+
+In our morning stand-up we concluded that linking the Users database to its corresponding form would be a priority, as well as aiming towards:
+* Attaching and displaying username with a post.
+* Existing users are able to log in.
+* Raises errors if sign in details are incorrect, redirecting the user to sign up if they do not have an account already.
+* Styling fixes (correcting background image on homepage, add a log out button).
+
+However we also believe it is greatly in our interest to not just implement, but to understand the database environment. 
+
+#### Retrospective
+Ultimately, by the end of the morning we aim to have a more developed understanding of a database’s interaction with rails, travis, and heroku as well as successfully link the Users database to the ‘sign in’ html form. Styling fixes, although ranked a lower priority, are also being worked on (shout out to Marcus).
+
+---
 
 
 ## Knowledge-share sessions
