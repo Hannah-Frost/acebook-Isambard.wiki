@@ -167,6 +167,8 @@ Ultimately, by the end of the morning we aim to have a more developed understand
 
 #### Week 1, Friday, Afternoon
 
+During the afternoon we will continue to integrate Devise into our project (specifically linking create an account to the database and linking sessions to the log in function). We will be mobbing for the first hour and monitor our progress. After the hour we will review if it was effective to work as a full group on Devise and depending on the verdict, decide whether to split or continue mobbing.
+
 #### Reflections
 
 #### Understanding how rails handles different environments and databases:
@@ -180,7 +182,6 @@ Test environment is only interacted with when using RSpec or directly looking in
 Overall, the test and production environments are not typically manually altered.
 
 #### Experimenting with Devise:
-
 
 Devise is a rack-based engine that allows for easier authentication of users.
 
