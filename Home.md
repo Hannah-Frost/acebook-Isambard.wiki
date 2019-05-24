@@ -197,6 +197,14 @@ A main takeaway from this has been to research potential add-ons in advance as i
 
 #### Retrospective
 
+The beginning of the mobbing was successful, however once we entered more unfamiliar territory it became too difficult for everyone to follow along. We have since decided it is a good idea to stop mobbing when the navigators can no longer clearly navigate due to disagreements on how to proceed or confusion with instructions. When this stage is reached we should instead split off to focus our learning. Furthermore, we have emphasised the importance of continuing to share our findings as we have consistently done so throughout our reflections.
+
+We also collectively made our way through a team assessment form, analysing if we have met certain requirements. Tomorrow we will correct any requirements not met, which includes:
+* Add instructions on how to contribute to project in README.
+* Add instructions on how to deploy app in README.
+* Add a link to the wiki in README, citing it as the documentation of our project's journey.
+* Discuss and practice request / response cycles within our project.
+
 ---
 
 
