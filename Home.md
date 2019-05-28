@@ -207,6 +207,40 @@ We also collectively made our way through a team assessment form, analysing if w
 
 ---
 
+#### Week 2, Tuesday, Morning
+
+Morning standup notes:
+
+This morning's standup started with a recap from Fridays retro, listing out our current to-dos.
+
+* Authentication: User sign up (hidden params) & login
+* Attach usernames to 'posts'
+* Align on a new 2 day sprint goal, agree on the new MVP! utilised the feedback from client!
+* Break 'likes' feature down into user stories
+* Convert new post issues user stories (clear Trello remnants)
+* assign issues to members
+* tackle small setup issues
+
+We agreed that the new MVP has to meet authentication functionality, further clarifications to be made tomorrow when we have all members. User authorisations was set as our number one priority, agreed that least one team will be working on this until resolved. Morning tasks where then split as follows:
+
+First team worked on authorisations.
+Second team working on user stories, set to pick up a smaller issue if completed.
+One individual (Marcus) on a small task, set to join first team when done.
+
+#### Reflections
+
+The standup was very efficiently carried out. Nice distribution of work where everyone was clear on what needed to be done. We where one member down and rightly decided to hold off on cementing some decisions (open to adapt)
+
+---
+
+#### Week 2, Tuesday, Afternoon
+
+#### Reflections
+
+#### Retrospective
+
+
+---
 
 ## Knowledge-share sessions
 
