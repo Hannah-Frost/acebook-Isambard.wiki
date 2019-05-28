@@ -217,15 +217,15 @@ This morning's standup started with a recap from Fridays retro, listing out our 
 * Attach usernames to 'posts'
 * Align on a new 2 day sprint goal, agree on the new MVP! utilised the feedback from client!
 * Break 'likes' feature down into user stories
-* Convert new post issues user stories (clear Trello remnants)
+* Convert new post issues into user stories (clear Trello remnants)
 * assign issues to members
 * tackle small setup issues
 
-We agreed that the new MVP has to meet authentication functionality, further clarifications to be made tomorrow when we have all members. User authorisations was set as our number one priority, agreed that least one team will be working on this until resolved. Morning tasks where then split as follows:
+We agreed that the new MVP has to have user authentication functionality, additional clarifications to be made tomorrow when we have all members. With authorisations set as our number one priority, we agreed that least one team will be working on this until resolved. Morning tasks where then split as follows:
 
-First team worked on authorisations.
+First team worked on authentication.
 Second team working on user stories, set to pick up a smaller issue if completed.
-One individual (Marcus) on a small task, set to join first team when done.
+One individual on a smaller task, set to join first team when done.
 
 #### Reflections
 
@@ -235,10 +235,25 @@ The standup was very efficiently carried out. Nice distribution of work where ev
 
 #### Week 2, Tuesday, Afternoon
 
+Achievements were shared and tasks redistributed
+* added faster loading background 
+* added favicon
+* setup: git ignore coverage files
+* setup: coverage badge added, additional configuration needed but agreed to set as low priority
+* User stories updated: Post specs broken down, including new 'like' feature (Trello no longer needed)
+* authentication progress: Devise now working. New users can sign up, log in, receive sign up confirmation & appropriate error messages.
+
 #### Reflections
+
+We noted any new issues discovered and identified needed to be done next:
+* add username field. (stretch goal, add username to posts)
+* transfer style sheets
+* delete superfluos pages
+* hide forgotten password page (extra: style and incorporate it)
 
 #### Retrospective
 
+The coverage badge was successfully added, though the team working on it realised additional configuration would be needed. We all agreed to set this as low priority, as the coverage tool itself operates fine. Learnings were made in terms of unstaging git files to be ignored. Lots of progress was made towards MVP. Username field was successfully added. Username is now visible on sign in. Feature tests where updated to match new pathing.
 
 ---
 
