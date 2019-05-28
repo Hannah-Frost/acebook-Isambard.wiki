@@ -150,7 +150,7 @@ We would like to understand how the three databases we currently have (Test, Dev
 
 ---
 
-#### Week 1, Friday, Morning
+#### <a name="week1Friday">Week 1, Friday, Morning</a>
 
 In our morning stand-up we concluded that linking the Users database to its corresponding form would be a priority, as well as aiming towards:
 * Attaching and displaying username with a post.
@@ -206,8 +206,7 @@ We also collectively made our way through a team assessment form, analysing if w
 * Discuss and practice request / response cycles within our project.
 
 ---
-
-#### Week 2, Tuesday, Morning
+#### <a name="week2Tuesday">Week 2, Tuesday, Morning</a> 
 
 Morning standup notes:
 
