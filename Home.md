@@ -313,3 +313,31 @@ Our wiki would be of more use to us if we were able to view the resources we ref
 
 ---
 
+#### Week 2, Thursday, Afternoon
+We have now merged most branches and fixed conflicts / RSpec errors. Our app was not visible in heroku, despite deploying. After looking into the production environment, we realised that its database was out-of-date as it was missing a users table.
+It was resolved using [this StackOverflow question](https://stackoverflow.com/questions/28416156/devise-user-sign-up-on-heroku-deployment) - we did find that the first solution here was unnecessary, and we only needed to:
+
+Run `heroku pg:reset DATABASE --app “acebook-isambard”`
+
+Run `heroku run rake db:migrate --app “acebook-isambard”`. 
+
+The posts page now has a functioning delete button, allowing a user to delete their posts. However, a user can ONLY delete posts that they have made themselves. This was achieved by adding `<% if current_user.id == post.user_id %>` before displaying the delete button.
+
+Understanding what the button should look like (and how to style it) in order to delete a post: [StackOverflow Question.](https://stackoverflow.com/questions/47966824/style-rails-button-to/47966832)
+
+Determining what should be added to the PostsController in order to allow for a post to be deleted: [StackOverflow Question.](https://stackoverflow.com/questions/4177686/how-do-you-delete-an-activerecord-object)
+
+#### Reflection
+We feel we haven't interacted with our client enough, so we will be reaching out to them today to see if they would like any final changes. We are prioritising the posts page this afternoon, by focusing on implementing likes and the editing of posts as well as minor bug fixes.
+
+* Like and unlike posts.
+* Edit posts.
+* Time on posts is 1 hour out (fix).
+* Order posts: most recent at top.
+* Redirect to sign up.
+* Finish merging of styling branch.
+* Check-in with client.
+
+#### Retrospective
+
+---
