@@ -341,3 +341,41 @@ We feel we haven't interacted with our client enough, so we will be reaching out
 #### Retrospective
 
 ---
+
+#### Useful links + problem solutions
+
+Devise wiki - great starting point for many devise issues:
+* https://github.com/plataformatec/devise/wiki/_pages
+
+How to make the Sign up page be root page (in Devise):
+* https://stackoverflow.com/questions/18903145/how-to-make-sign-up-page-be-root-page-in-devise
+
+How to redirect unauthorised visits:
+* https://github.com/plataformatec/devise/wiki/Redirect-to-new-registration-(sign-up)-path-if-unauthenticated
+* By default, Devise's `authenticate_user!` filter will redirect unauthenticated users to the login page. Example:
+```ruby
+class PostsController < ApplicationController
+  before_action :authenticate_user!
+  def new
+    @post = Post.new
+  end
+end
+
+```
+
+How to stub the authentication process when testing:
+* https://github.com/plataformatec/devise/wiki/How-To:-Stub-authentication-in-controller-specs
+* make sure to also load the test helpers into spec/rails_helper.rb
+```ruby
+require 'spec_helper'
+require 'rspec/rails'
+# note: require 'devise' after require 'rspec/rails'
+require 'devise'
+
+RSpec.configure do |config|
+  # For Devise > 4.1.1
+  config.include Devise::Test::ControllerHelpers, :type => :controller
+  # Use the following instead if you are on Devise <= 4.1.1
+  # config.include Devise::TestHelpers, :type => :controller
+end
+```
