@@ -298,3 +298,18 @@ The team was productive by the day’s end and each pair was able to demonstrate
 * Sorting out Devise from the beginning is imperative for avoiding bugs with TDD and routing.
 
 ---
+
+#### Week 2, Thursday, Morning
+This morning we discussed the user stories that revolved around where to redirect a user if a login fails. This was to ensure we have interpreted the client’s requirements correctly.
+
+* Change redirect from login page to sign-up page.
+* Update tests for user controller (coverage is currently 89%).
+* Merge together branches.
+* Update wiki with useful resources we’ve used.
+
+
+#### Reflection
+Our wiki would be of more use to us if we were able to view the resources we referenced in order to solve issues. Our approach this morning will be to review active branches and, so we can have the same files for clarity, mob together to merge the branches that require merging before splitting up again into teams.
+
+---
+
