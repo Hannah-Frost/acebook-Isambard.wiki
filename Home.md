@@ -340,6 +340,12 @@ We feel we haven't interacted with our client enough, so we will be reaching out
 
 #### Retrospective
 
+Although we did not complete the like functionality today, we did make great progress with adding features for the posts (deleting, editing).
+
+[How to edit ActiveRecord attributes.](https://zaiste.net/rails_activerecord_updating_attributes_object_fields/)
+
+The styling branches have also been merged. We realised we should also look into adding comments, however as we will be presenting our product tomorrow we need to determine how much of that feature we can implement before the presentation. Our focus tomorrow will be on fixing any current styling issues and working on adding likes.
+
 ---
 
 #### Useful links + problem solutions
