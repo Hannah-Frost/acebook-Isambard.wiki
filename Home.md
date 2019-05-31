@@ -385,3 +385,20 @@ RSpec.configure do |config|
   # config.include Devise::TestHelpers, :type => :controller
 end
 ```
+
+---
+
+#### Week 2, Friday, Morning
+
+We started this mornings retro with a recap of what was covered in yesterday's retro and made note of what was currently outstanding and who would be working on which tickets:
+* Likes and unlikes need to be added - Xain/ Marcus
+* Fixed test for the edit post function - Hannah/ Ayelisha
+* Implement comments - Hannah/ Ayelisha
+* Update User controller tests - Xain/ Marcus
+* Hide notice messages - Max/ Jose
+* Style new & edit posts and edit user pages - Max/ Jose
+
+# Reflections
+This mornings retrospective went well and we managed to keep the session short and to the point. We felt like there is a decent amount of work to get on with and will check in later in the day to see how it is going.
+
+We has an interesting question from the coach as we had unfinished features production which is something we will discuss and evaluate how we can improve our Github workflow to avoid this issues.
